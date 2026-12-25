@@ -1,0 +1,1 @@
+Open this folder in Android Studio with JDK 17, Android SDK 35 and Gradle 8.9 installed. Sync Gradle (internet required for dependencies), then Build > Build APK(s). Output: app/build/outputs/apk/debug/app-debug.apk. This is a local search interface, not a firmware downloader, VPN or updater. No automatic firmware checks. External links open in the browser.
